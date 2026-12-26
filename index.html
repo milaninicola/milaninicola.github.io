@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  PRIMA DI PUBBLICARE (cerca queste parole nel file):
+  1. TUO-DOMINIO   -> URL reale del sito (canonical, og:url, og:image). Su GitHub Pages: https://USERNAME.github.io/REPO/
+  2. CONFIG        -> riga "NM_CONFIG" in fondo: LinkedIn, email, nome del file CV
+  3. og.png        -> carica il file accanto a index.html (1200x630)
+  4. cv.pdf        -> carica il PDF del CV accanto a index.html
+  5. POLICY        -> verifica con il tuo manager/HR cosa puoi pubblicare di EssilorLuxottica
+-->
+<title>Nicola Milani · Digital Marketing, B2B eCommerce &amp; Analytics</title>
+<meta name="description" content="Nicola Milani, digital marketer in Milan: B2B e-commerce, analytics and tools built with AI.">
+<meta name="theme-color" content="#0a1222">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1222'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='28' text-anchor='middle' fill='%237fa2ff'%3ENM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://TUO-DOMINIO/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nicola Milani · Digital Marketing, B2B eCommerce &amp; Analytics">
+<meta property="og:description" content="Digital marketer in Milan: B2B e-commerce, analytics and tools built with AI.">
+<meta property="og:url" content="https://TUO-DOMINIO/">
+<meta property="og:image" content="https://TUO-DOMINIO/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nicola Milani · Digital Marketing, B2B eCommerce &amp; Analytics">
+<meta name="twitter:description" content="Digital marketer in Milan: B2B e-commerce, analytics and tools built with AI.">
+<meta name="twitter:image" content="https://TUO-DOMINIO/og.png">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nicola Milani","jobTitle":"Digital Marketing & eCommerce","address":{"@type":"PostalAddress","addressLocality":"Milan","addressCountry":"IT"},"alumniOf":["Università Cattolica del Sacro Cuore","IUSVE"],"knowsAbout":["B2B eCommerce","Digital Analytics","Adobe Analytics","Marketing Operations","AI tools for marketing"]}
+</script>
+
+<script>
+/* lingua iniziale prima del primo paint: scelta salvata, altrimenti inglese */
+(function(){var l='en';try{var s=localStorage.getItem('nm-lang');if(s==='it'||s==='en'){l=s;}}catch(e){}
+var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classList.add('js');window.__nmLang=l;})();
+</script>
+
+<style>
+  :root{
+    --bg:#0a1222; --bg2:#0f1a2f; --ink:#eef2f8; --muted:#8e9bb3; --line:#1c2a45;
+    --a1:#3d6bff; --a2:#7fa2ff; --a3:#c4d3f2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  [hidden]{display:none!important}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  html[data-lang="en"] .l-it{display:none!important}
+  html[data-lang="it"] .l-en{display:none!important}
+  :focus-visible{outline:2px solid var(--a2);outline-offset:3px;border-radius:6px}
+  .skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px}
+  .skip:focus{top:12px}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:20;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(10,18,34,.7);border-bottom:1px solid transparent;transition:border-color .3s}
+  nav.scrolled{border-color:var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+  .logo{font-weight:700;letter-spacing:-.02em}
+  .logo span{color:var(--a2)}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--muted)}
+  nav ul a:hover{color:var(--ink)}
+  .nav-actions{display:flex;align-items:center;gap:10px}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+  .lang button{background:none;border:0;color:var(--muted);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;letter-spacing:.06em;cursor:pointer;transition:color .2s,background .2s}
+  .lang button:hover{color:var(--ink)}
+  html[data-lang="en"] .lang [data-set="en"],html[data-lang="it"] .lang [data-set="it"]{background:var(--ink);color:var(--bg)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:40px;height:36px;cursor:pointer;position:relative}
+  .menu-btn span{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);transition:transform .25s,top .25s}
+  .menu-btn span:nth-child(1){top:12px}
+  .menu-btn span:nth-child(2){top:20px}
+  nav.open .menu-btn span:nth-child(1){top:16px;transform:rotate(45deg)}
+  nav.open .menu-btn span:nth-child(2){top:16px;transform:rotate(-45deg)}
+  @media(max-width:700px){
+    nav ul{display:none}
+    .menu-btn{display:block}
+    nav.open{background:rgba(10,18,34,.97)}
+    nav.open ul{display:flex;flex-direction:column;gap:18px;position:absolute;top:64px;left:0;right:0;padding:22px 24px 26px;background:rgba(10,18,34,.97);border-bottom:1px solid var(--line);font-size:17px}
+  }
+
+  /* BUTTONS */
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--line);font-size:15px;font-weight:500;transition:transform .2s,background .2s,border-color .2s}
+  .btn:hover{transform:translateY(-2px);border-color:var(--muted)}
+  .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .btn.small{padding:8px 16px;font-size:14px}
+
+  /* HERO */
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:110px 0 96px}
+  canvas#net{position:absolute;inset:0;width:100%;height:100%}
+  .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:radial-gradient(ellipse at 30% 50%,rgba(10,18,34,.85) 0%,rgba(10,18,34,.35) 55%,rgba(10,18,34,0) 80%),linear-gradient(transparent 70%,var(--bg))}
+  .hero .wrap{position:relative;z-index:2;width:100%}
+  .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:clamp(46px,9vw,104px);line-height:.95;letter-spacing:-.04em;font-weight:800;margin-top:18px}
+  h1 .grad{background:linear-gradient(90deg,var(--a2),var(--a3),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 8s linear infinite}
+  @keyframes shine{to{background-position:200% center}}
+  .typed{font-size:clamp(20px,3.2vw,28px);color:var(--muted);margin-top:22px;min-height:1.5em}
+  .typed b{color:var(--ink);font-weight:600}
+  .cursor{display:inline-block;width:2px;height:1em;background:var(--a2);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .lede{max-width:600px;margin-top:18px;color:var(--a3);font-size:18px}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .chip{display:flex;align-items:baseline;gap:10px;padding:12px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(15,26,47,.65);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .2s,border-color .2s}
+  .chip:hover{transform:translateY(-2px);border-color:#2f4570}
+  .chip b{font-size:26px;letter-spacing:-.03em;line-height:1}
+  .chip span{color:var(--muted);font-size:14px}
+  .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:13px;letter-spacing:.1em;z-index:2;animation:bob 2s ease-in-out infinite}
+  @keyframes bob{50%{transform:translate(-50%,6px)}}
+  @media(max-width:700px),(max-height:720px){.scroll-hint{display:none}}
+
+  /* STRIP */
+  .strip{border-top:1px solid var(--line);padding:26px 0}
+  .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
+  .strip-label{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .strip ul{display:flex;flex-wrap:wrap;gap:8px 26px;list-style:none;font-size:15px;font-weight:600;color:var(--a3)}
+
+  /* SECTIONS */
+  .gallery{columns:3 280px;column-gap:18px;margin-top:40px}
+  .shot{break-inside:avoid;margin:0 0 18px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .shot-btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+  .shot img{display:block;width:100%;height:auto;transition:transform .4s}
+  .shot-btn:hover img{transform:scale(1.03)}
+  .shot-btn{overflow:hidden}
+  .shot figcaption{padding:14px 16px 16px;font-size:14px;color:var(--muted);line-height:1.5}
+  .shot figcaption b{color:var(--ink);font-weight:600}
+  .shot .sub{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px;color:var(--a2)}
+  .lb{position:fixed;inset:0;z-index:200;background:rgba(5,10,20,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:100%;border-radius:10px}
+  section{padding:110px 0;border-top:1px solid var(--line)}
+  .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--a2);margin-bottom:14px}
+  h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.03em;line-height:1.05;margin-bottom:44px;max-width:720px}
+  .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .js .reveal.in{opacity:1;transform:none}
+
+  /* CARDS */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .card{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:28px;overflow:hidden;transition:transform .3s,border-color .3s;transform-style:preserve-3d}
+  .card:hover{border-color:#2f4570}
+  .card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(61,107,255,.14),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+  .card:hover::before{opacity:1}
+  .card .tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:16px;border:1px solid var(--line)}
+  .t-work{background:rgba(61,107,255,.14);color:#a9bfff}
+  .t-side{background:rgba(127,162,255,.08);color:#c4d3f2}
+  .t-brand{background:rgba(196,211,242,.06);color:#dfe6f4}
+  .card h3{font-size:22px;letter-spacing:-.02em;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:16px}
+  .card .metric{margin-top:16px;font-weight:600;font-size:15px;color:var(--a3)}
+  .card .icon{font-size:30px;margin-bottom:12px;display:block}
+  .card.wide{grid-column:1/-1}
+
+  /* TIMELINE */
+  .timeline{position:relative;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a1),var(--a2),transparent)}
+  .tl{position:relative;padding:0 0 34px}
+  .tl::before{content:"";position:absolute;left:-28px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--a2)}
+  .tl .when{font-size:14px;color:var(--muted)}
+  .tl h3{font-size:20px;letter-spacing:-.01em}
+  .tl p{color:var(--muted);font-size:16px}
+
+  /* TOOLS */
+  .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  .track{display:flex;width:max-content;animation:scroll 40s linear infinite}
+  .set{display:flex;gap:12px;padding-right:12px}
+  .marquee.rev{margin-top:12px}
+  .marquee.rev .track{animation-direction:reverse}
+  .marquee:hover .track{animation-play-state:paused}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .pill{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);font-size:15px;white-space:nowrap}
+
+  /* CONTACT */
+  .contact-box{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:44px 28px;text-align:center}
+  .contact-box h2{margin:0 auto 14px}
+  .contact-box p{color:var(--muted);max-width:520px;margin:0 auto 22px}
+  .ticks{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin:0 auto 28px;color:var(--a3);font-size:15px}
+  .ticks li::before{content:"✓";color:var(--a2);margin-right:8px}
+  .contact-box .links{justify-content:center;margin-top:0}
+
+  footer{padding:40px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  #devbanner{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#ffd166;color:#1a1a1a;border-radius:12px;padding:10px 14px;font-size:13px;text-align:center}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal{opacity:1;transform:none}
+    .marquee{-webkit-mask-image:none;mask-image:none}
+    .track{width:auto}
+    .set{flex-wrap:wrap}
+  }
+</style>
+<noscript><style>.js .reveal,.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<a class="skip" href="#main"><span class="l-en">Skip to content</span><span class="l-it">Vai al contenuto</span></a>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Nicola Milani, home">NM<span>.</span></a>
+    <ul id="menu">
+      <li><a href="#work"><span class="l-en">Work</span><span class="l-it">Lavoro</span></a></li>
+      <li><a href="#projects"><span class="l-en">Projects</span><span class="l-it">Progetti</span></a></li>
+      <li><a href="#design"><span class="l-en">Design</span><span class="l-it">Design</span></a></li>
+      <li><a href="#path"><span class="l-en">Path</span><span class="l-it">Percorso</span></a></li>
+      <li><a href="#contact"><span class="l-en">Contact</span><span class="l-it">Contatti</span></a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang" role="group" aria-label="Language / Lingua"><button type="button" data-set="en" lang="en">EN</button><button type="button" data-set="it" lang="it">IT</button></div>
+      <a class="btn primary small" data-link="cv" data-cta="nav-cv" download><span class="l-en">CV</span><span class="l-it">CV</span></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="kicker">Milan, Italy</div>
+    <h1>Nicola<br><span class="grad">Milani</span></h1>
+    <div class="typed" aria-hidden="true"><span id="typed"></span><span class="cursor"></span></div>
+    <p class="lede">
+      <span class="l-en">Marketing Operations and AI Marketing. I work where B2B e-commerce, analytics and AI-built tools meet.</span>
+      <span class="l-it">Marketing Operations e AI Marketing. Lavoro dove si incontrano e-commerce B2B, analytics e strumenti costruiti con l'AI.</span>
+    </p>
+    <div class="links">
+      <a class="btn primary" data-link="cv" data-cta="hero-cv" download><span class="l-en">Download CV</span><span class="l-it">Scarica il CV</span></a>
+      <a class="btn" data-link="linkedin" data-cta="hero-linkedin">LinkedIn</a>
+      <a class="btn" data-link="email" data-cta="hero-email">Email</a>
+    </div>
+    <div class="chips reveal">
+      <a class="chip" href="#work"><b data-count="130" data-suffix="K+">130K+</b><span><span class="l-en">B2B users</span><span class="l-it">utenti B2B</span></span></a>
+      <a class="chip" href="#work"><b data-count="48" data-suffix="+">48+</b><span><span class="l-en">countries</span><span class="l-it">paesi</span></span></a>
+      <a class="chip" href="#projects"><b data-count="441" data-suffix="K+">441K+</b><span><span class="l-en">views, top TEDx talk</span><span class="l-it">visualizzazioni, talk TEDx top</span></span></a>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#work" aria-label="Scroll"><span class="l-en">SCROLL</span><span class="l-it">SCORRI</span></a>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <span class="strip-label"><span class="l-en">Experience and education</span><span class="l-it">Esperienze e studi</span></span>
+    <ul>
+      <li>EssilorLuxottica</li>
+      <li>Reckitt</li>
+      <li>TEDxUNICATT</li>
+      <li>Università Cattolica</li>
+      <li>IUSVE</li>
+    </ul>
+  </div>
+</div>
+
+<main id="main">
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="l-en">Day job</span><span class="l-it">Lavoro</span></div>
+      <h2 class="reveal"><span class="l-en">B2B e-commerce for a global eyewear group, measured end to end.</span><span class="l-it">E-commerce B2B per un gruppo globale dell'occhialeria, misurato end to end.</span></h2>
+      <!-- POLICY: verifica con manager/HR quali numeri e quali campagne puoi pubblicare. Nel dubbio usa dati aggregati o anonimizzati. -->
+      <div class="grid">
+        <div class="card wide reveal">
+          <span class="tag t-work"><span class="l-en">Platforms</span><span class="l-it">Piattaforme</span></span>
+          <h3><span class="l-en">B2B platform management</span><span class="l-it">Gestione delle piattaforme B2B</span></h3>
+          <p><span class="l-en">Day-to-day management of the B2B e-commerce platforms and campaign coordination across 48+ countries, with performance reporting in Adobe Analytics.</span><span class="l-it">Gestione quotidiana delle piattaforme e-commerce B2B e coordinamento delle campagne in oltre 48 paesi, con reporting delle performance su Adobe Analytics.</span></p>
+          <p class="metric"><span class="l-en">130K+ B2B users</span><span class="l-it">130K+ utenti B2B</span></p>
+        </div>
+        <div class="card reveal">
+          <span class="tag t-work"><span class="l-en">Launch</span><span class="l-it">Lancio</span></span>
+          <h3><span class="l-en">Smart glasses go-to-market</span><span class="l-it">Go-to-market degli smart glasses</span></h3>
+          <p><span class="l-en">Teaser and launch campaigns for opticians across Europe, tracked from banner to request.</span><span class="l-it">Campagne teaser e di lancio per gli ottici in tutta Europa, tracciate dal banner alla richiesta.</span></p>
+          <!-- METRICA: aggiungi un numero con baseline e periodo, es. <p class="metric">+X% richieste vs lancio precedente</p> -->
+        </div>
+        <div class="card reveal">
+          <span class="tag t-work">Analytics</span>
+          <h3><span class="l-en">ROI model</span><span class="l-it">Modello di ROI</span></h3>
+          <p><span class="l-en">Links each initiative to its cost and results, so the team knows what to repeat and what to drop.</span><span class="l-it">Collega ogni iniziativa al suo costo e ai suoi risultati, così il team sa cosa ripetere e cosa abbandonare.</span></p>
+          <!-- METRICA: es. numero di iniziative valutate con il modello -->
+        </div>
+        <div class="card reveal">
+          <span class="tag t-work">Testing</span>
+          <h3><span class="l-en">Landing pages and A/B tests</span><span class="l-it">Landing page e test A/B</span></h3>
+          <p><span class="l-en">Analytics reviews and test design to choose layouts on data, not on opinion.</span><span class="l-it">Analisi dei dati e disegno dei test per scegliere i layout sui dati, non sulle opinioni.</span></p>
+          <!-- METRICA: es. variazione di conversione del test migliore, con periodo -->
+        </div>
+        <div class="card reveal">
+          <span class="tag t-work">AI</span>
+          <h3><span class="l-en">AI-assisted editorial planning</span><span class="l-it">Pianificazione editoriale con l'AI</span></h3>
+          <p><span class="l-en">A planning model built with AI tools that turns a season of campaigns into one shared calendar.</span><span class="l-it">Un modello di pianificazione costruito con strumenti AI che trasforma una stagione di campagne in un unico calendario condiviso.</span></p>
+          <!-- METRICA: es. ore risparmiate a settimana, con come le hai misurate -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="l-en">After hours</span><span class="l-it">Fuori orario</span></div>
+      <h2 class="reveal"><span class="l-en">Things I build because I need them.</span><span class="l-it">Cose che costruisco perché mi servono.</span></h2>
+      <div class="grid">
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">🏋️</span><span class="tag t-side">Web app</span>
+          <h3><span class="l-en">Training app</span><span class="l-it">App di allenamento</span></h3>
+          <p><span class="l-en">A personal workout app with planned sets, an algorithm that says when to add, hold or drop weight, a built-in timer and automatic progress logs. Built with AI coding tools when my timer app went paid.</span><span class="l-it">Un'app personale per l'allenamento con serie pianificate, un algoritmo che indica quando aumentare, mantenere o ridurre il carico, un timer integrato e log dei progressi automatici. Costruita con strumenti AI di coding quando la mia app timer è passata a pagamento.</span></p>
+          <!-- DEMO: se l'app è pubblica, scommenta e metti l'URL (una demo dal vivo è la tua prova migliore per "AI Marketing"):
+          <p class="metric"><a href="https://URL-DELLA-DEMO" target="_blank" rel="noopener" data-cta="demo-training"><span class="l-en">Try it live →</span><span class="l-it">Provala dal vivo →</span></a></p> -->
+        </div>
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">🦖</span><span class="tag t-brand">Brand</span>
+          <h3>SATA</h3>
+          <p><span class="l-en">My own t-shirt label: black tees in organic and recycled cotton, with a fossil-inspired mark in the spirit of outdoor brands.</span><span class="l-it">Il mio marchio di t-shirt: magliette nere in cotone biologico e riciclato, con un segno ispirato ai fossili nello spirito dei brand outdoor.</span></p>
+        </div>
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">🎤</span><span class="tag t-brand"><span class="l-en">Events</span><span class="l-it">Eventi</span></span>
+          <h3>TEDxUNICATT</h3>
+          <p><span class="l-en">Marketing lead for four editions. The top talk passed 441K YouTube views.</span><span class="l-it">Responsabile marketing per quattro edizioni. Il talk più visto ha superato le 441K visualizzazioni su YouTube.</span></p>
+          <p class="metric"><span class="l-en">441K+ views on the top talk</span><span class="l-it">441K+ visualizzazioni sul talk più visto</span></p>
+        </div>
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">📈</span><span class="tag t-side"><span class="l-en">Web app</span><span class="l-it">Web app</span></span>
+          <h3><span class="l-en">Investment app</span><span class="l-it">App per gli investimenti</span></h3>
+          <p><span class="l-en">A personal app to follow my ETF portfolio in one place.</span><span class="l-it">Un'app personale per seguire il mio portafoglio di ETF in un unico posto.</span></p>
+        </div>
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">❤️</span><span class="tag t-side"><span class="l-en">Idea</span><span class="l-it">Idea</span></span>
+          <h3><span class="l-en">Polar H10 heart monitor app</span><span class="l-it">App per il cardiofrequenzimetro Polar H10</span></h3>
+          <p><span class="l-en">An iPhone app idea that turns a Polar H10 chest strap into an all-day heart data logger, with a daily summary. A personal tool, not a medical device.</span><span class="l-it">Idea di app per iPhone che trasforma la fascia Polar H10 in un registratore di dati cardiaci per tutta la giornata, con un riepilogo quotidiano. Strumento personale, non un dispositivo medico.</span></p>
+        </div>
+        <div class="card reveal">
+          <span class="icon" aria-hidden="true">⚙️</span><span class="tag t-side"><span class="l-en">Automation</span><span class="l-it">Automazione</span></span>
+          <h3><span class="l-en">Everyday automations</span><span class="l-it">Automazioni quotidiane</span></h3>
+          <p><span class="l-en">Small pipelines with APIs and GitHub Actions that collect, sort and summarise information so I don't have to.</span><span class="l-it">Piccole pipeline con API e GitHub Actions che raccolgono, ordinano e riassumono informazioni al posto mio.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="design">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="l-en">Design</span><span class="l-it">Design</span></div>
+      <h2 class="reveal"><span class="l-en">Brand, events and interfaces I designed.</span><span class="l-it">Brand, eventi e interfacce che ho disegnato.</span></h2>
+      <div class="gallery">
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/urban-tales.jpg" aria-label="Urban Tales"><img src="img/urban-tales.jpg" alt="Urban Tales, TEDxUNICATT 2025" loading="lazy"></button>
+          <figcaption><b>Urban Tales</b> <span class="sub">TEDxUNICATT 2025</span><span class="l-en">Visual identity and social kit for the event on how cities shape our lives.</span><span class="l-it">Identità visiva e kit social per l'evento su come le città cambiano le nostre vite.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/beyond.jpg" aria-label="Beyond"><img src="img/beyond.jpg" alt="Beyond, TEDxUNICATT 2024" loading="lazy"></button>
+          <figcaption><b>Beyond</b> <span class="sub">TEDxUNICATT 2024</span><span class="l-en">Identity, printed programme and speaker cards for the edition on looking past limits.</span><span class="l-it">Identità, programma stampato e card dei relatori per l'edizione sul guardare oltre i limiti.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/slow-motion.jpg" aria-label="Slow Motion"><img src="img/slow-motion.jpg" alt="Slow Motion, TEDxUNICATT 2024" loading="lazy"></button>
+          <figcaption><b>Slow Motion</b> <span class="sub">TEDxUNICATT 2024</span><span class="l-en">Logo system and event branding on living at a more balanced pace.</span><span class="l-it">Sistema di logo e immagine coordinata dell'evento sul vivere a un ritmo più equilibrato.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/urban-careers.jpg" aria-label="Urban Careers"><img src="img/urban-careers.jpg" alt="Urban Careers, TEDxUNICATT" loading="lazy"></button>
+          <figcaption><b>Urban Careers</b> <span class="sub">TEDxUNICATT</span><span class="l-en">Poster, speaker cards and programme for a career-focused panel in Milan.</span><span class="l-it">Locandina, card dei relatori e programma per un panel sul lavoro a Milano.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/cremona.jpg" aria-label="Cremona in Pensione"><img src="img/cremona.jpg" alt="Cremona in Pensione, Concept" loading="lazy"></button>
+          <figcaption><b>Cremona in Pensione</b> <span class="sub">Concept</span><span class="l-en">A cultural event concept to bring young people back to the city, with context analysis and programme.</span><span class="l-it">Concept di evento culturale per riportare i giovani in città, con analisi di contesto e programma.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/glam-rock.jpg" aria-label="Glam Rock"><img src="img/glam-rock.jpg" alt="Glam Rock, Campaign concept" loading="lazy"></button>
+          <figcaption><b>Glam Rock</b> <span class="sub">Campaign concept</span><span class="l-en">A communication concept for a music event, from posters to Instagram.</span><span class="l-it">Un concept di comunicazione per un evento musicale, dai poster a Instagram.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/namastenow.jpg" aria-label="NamasteNow"><img src="img/namastenow.jpg" alt="NamasteNow, App concept" loading="lazy"></button>
+          <figcaption><b>NamasteNow</b> <span class="sub">App concept</span><span class="l-en">UX/UI design of a yoga lessons app: onboarding, course catalogue, booking and payment.</span><span class="l-it">Progetto UX/UI di un'app per lezioni di yoga: onboarding, catalogo corsi, prenotazione e pagamento.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/dispensa-emilia.jpg" aria-label="Dispensa Emilia"><img src="img/dispensa-emilia.jpg" alt="Dispensa Emilia, Process book" loading="lazy"></button>
+          <figcaption><b>Dispensa Emilia</b> <span class="sub">Process book</span><span class="l-en">Analysis of a food chain and a strategy to grow customer service and app use.</span><span class="l-it">Analisi di una catena food e strategia per migliorare servizio clienti e uso dell'app.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="l-en">Path</span><span class="l-it">Percorso</span></div>
+      <h2 class="reveal"><span class="l-en">From advertising to data-driven marketing.</span><span class="l-it">Dalla pubblicità al marketing guidato dai dati.</span></h2>
+      <div class="timeline">
+        <div class="tl reveal"><div class="when"><span class="l-en">2026 – present</span><span class="l-it">2026 – oggi</span></div><h3>EssilorLuxottica · Digital Marketing &amp; eCommerce</h3><p><span class="l-en">B2B platforms, campaign coordination, analytics, AI adoption.</span><span class="l-it">Piattaforme B2B, coordinamento delle campagne, analytics, adozione dell'AI.</span></p></div>
+        <!-- DATE: aggiungi gli anni di Reckitt nel campo "when" -->
+        <div class="tl reveal"><div class="when"><span class="l-en">Previously</span><span class="l-it">Prima</span></div><h3>Reckitt · Assistant Key Account Manager</h3><p><span class="l-en">Sales support and account analysis for retail customers.</span><span class="l-it">Supporto alle vendite e analisi dei clienti retail.</span></p></div>
+        <div class="tl reveal"><div class="when"><span class="l-en">Four editions</span><span class="l-it">Quattro edizioni</span></div><h3>TEDxUNICATT · Marketing Manager</h3><p><span class="l-en">Communication and audience growth for the event.</span><span class="l-it">Comunicazione e crescita del pubblico dell'evento.</span></p></div>
+        <div class="tl reveal"><div class="when"><span class="l-en">Master's degree</span><span class="l-it">Laurea magistrale</span></div><h3><span class="l-en">Università Cattolica, Milan</span><span class="l-it">Università Cattolica, Milano</span></h3><p><span class="l-en">Marketing and Communication · 110/110 cum laude</span><span class="l-it">Marketing e Comunicazione · 110/110 con lode</span></p></div>
+        <div class="tl reveal"><div class="when"><span class="l-en">Bachelor's degree</span><span class="l-it">Laurea triennale</span></div><h3><span class="l-en">IUSVE, Venice</span><span class="l-it">IUSVE, Venezia</span></h3><p>Advertising &amp; Marketing</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="toolkit">
+    <div class="wrap">
+      <div class="eyebrow reveal">Toolkit</div>
+      <h2 class="reveal"><span class="l-en">What I work with.</span><span class="l-it">Con cosa lavoro.</span></h2>
+    </div>
+    <div class="marquee"><div class="track"><div class="set">
+      <span class="pill">Adobe Analytics</span><span class="pill">GA4</span><span class="pill">Power BI</span><span class="pill">Excel</span><span class="pill">PowerPoint</span><span class="pill">CMS</span><span class="pill">Jira</span><span class="pill">Figma</span><span class="pill">Adobe CC</span><span class="pill">HubSpot CRM</span>
+    </div></div></div>
+    <div class="marquee rev"><div class="track"><div class="set">
+      <span class="pill">Claude</span><span class="pill">Copilot</span><span class="pill">Gemini</span><span class="pill">Synthesia</span><span class="pill">GitHub Actions</span><span class="pill">APIs</span>
+    </div></div></div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <div class="eyebrow"><span class="l-en">Contact</span><span class="l-it">Contatti</span></div>
+        <h2><span class="l-en">Let's talk about the role.</span><span class="l-it">Parliamo del ruolo.</span></h2>
+        <p><span class="l-en">Hiring for Marketing Operations or AI Marketing? Send me a note and tell me about the team.</span><span class="l-it">Cerchi qualcuno per Marketing Operations o AI Marketing? Scrivimi e raccontami il team.</span></p>
+        <!-- RASSICURAZIONI: tieni solo ciò che sei sicuro di mantenere, la promessa dei 2 giorni lavorativi in particolare -->
+        <ul class="ticks">
+          <li><span class="l-en">Reply within 2 working days</span><span class="l-it">Risposta entro 2 giorni lavorativi</span></li>
+          <li><span class="l-en">Italian or English</span><span class="l-it">Italiano o inglese</span></li>
+          <li><span class="l-en">Based in Milan, working in an international team</span><span class="l-it">A Milano, in un team internazionale</span></li>
+        </ul>
+        <div class="links">
+          <a class="btn primary" data-link="email" data-cta="contact-email"><span class="l-en">Email me</span><span class="l-it">Scrivimi</span></a>
+          <a class="btn" data-link="linkedin" data-cta="contact-linkedin">LinkedIn</a>
+          <a class="btn" data-link="cv" data-cta="contact-cv" download><span class="l-en">Download CV</span><span class="l-it">Scarica il CV</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Nicola Milani</span><span><span class="l-en">Built with AI tools, hosted on GitHub Pages</span><span class="l-it">Costruito con strumenti AI, ospitato su GitHub Pages</span></span></div>
+</footer>
+
+<script id="config">
+/* ===== CONFIG: modifica solo qui ===== */
+window.NM_CONFIG = {
+  linkedin: 'https://www.linkedin.com/in/milaninicola',
+  email: 'mnicola2525@gmail.com',
+  cv: 'cv.pdf',
+  goatcounter: ''   /* opzionale: il codice del tuo sito GoatCounter (conta i click sulle CTA). Vuoto = nessuno script esterno. */
+};
+</script>
+
+<script>
+(function(){
+  var CONFIG = window.NM_CONFIG, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement, lang = window.__nmLang || 'en';
+  var dev = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+
+  /* ---------- link configurabili ---------- */
+  function isPh(v){ return !v || /TUO-|TUA-|esempio\.com/.test(v); }
+  var missing = [];
+  ['linkedin','email','cv'].forEach(function(k){ if (isPh(CONFIG[k])) missing.push(k); });
+  var canon = document.querySelector('link[rel="canonical"]');
+  if (canon && /TUO-DOMINIO/.test(canon.getAttribute('href'))) missing.push('dominio');
+
+  function mailHref(){
+    var subj = lang === 'it' ? 'Opportunità per Nicola Milani' : 'Opportunity for Nicola Milani';
+    var body = lang === 'it' ? 'Ciao Nicola,\n\nti scrivo per il ruolo di ' : 'Hi Nicola,\n\nI am writing about the role of ';
+    return 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  }
+  function applyLinks(){
+    document.querySelectorAll('[data-link]').forEach(function(a){
+      var t = a.getAttribute('data-link'), href = '', bad = false;
+      if (t === 'linkedin'){ href = CONFIG.linkedin; bad = isPh(href); a.target = '_blank'; a.rel = 'noopener'; }
+      else if (t === 'email'){ href = mailHref(); bad = isPh(CONFIG.email); }
+      else if (t === 'cv'){ href = CONFIG.cv; bad = isPh(href); }
+      if (bad && !dev){ a.hidden = true; } else { a.hidden = false; a.setAttribute('href', href); }
+    });
+  }
+  if (missing.length){
+    console.warn('[NM] Da configurare prima di pubblicare:', missing.join(', '));
+    if (dev){
+      var b = document.createElement('div'); b.id = 'devbanner';
+      b.textContent = 'Da configurare prima di pubblicare: ' + missing.join(', ') + '. Vedi CONFIG in fondo al file e i tag TUO-DOMINIO.';
+      document.body.appendChild(b);
+    }
+  }
+
+  /* ---------- analytics opzionale, solo se configurato ---------- */
+  if (CONFIG.goatcounter){
+    var gs = document.createElement('script'); gs.async = true; gs.src = 'https://gc.zgo.at/count.js';
+    gs.setAttribute('data-goatcounter', 'https://' + CONFIG.goatcounter + '.goatcounter.com/count');
+    document.head.appendChild(gs);
+  }
+  document.addEventListener('click', function(e){
+    var el = e.target.closest ? e.target.closest('[data-cta]') : null; if (!el) return;
+    var n = el.getAttribute('data-cta');
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path:'cta/' + n, title:n, event:true}); } catch(_) {}
+  });
+
+  /* ---------- nav ---------- */
+  var navEl = document.getElementById('nav'), mb = document.getElementById('menuBtn');
+  window.addEventListener('scroll', function(){ navEl.classList.toggle('scrolled', window.scrollY > 20); });
+  mb.addEventListener('click', function(){ var o = navEl.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  document.querySelectorAll('#menu a').forEach(function(a){ a.addEventListener('click', function(){ navEl.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }); });
+
+  /* ---------- testo digitato ---------- */
+  var ROLES = {
+    en: ['<b>Digital Marketing</b>', '<b>B2B eCommerce</b> &amp; Analytics', 'tools built with <b>AI</b>'],
+    it: ['<b>Digital Marketing</b>', '<b>eCommerce B2B</b> e Analytics', 'strumenti costruiti con <b>AI</b>']
+  };
+  var tEl = document.getElementById('typed'), tTok = 0;
+  function strip(s){ var d = document.createElement('div'); d.innerHTML = s; return d.textContent; }
+  function startTyping(){
+    var my = ++tTok, roles = ROLES[lang];
+    if (reduce){ tEl.innerHTML = roles[0] + ' · ' + roles[1]; return; }
+    var r = 0, i = 0, del = false; tEl.textContent = '';
+    (function tick(){
+      if (my !== tTok) return;
+      var full = roles[r], plain = strip(full);
+      i += del ? -1 : 1;
+      tEl.textContent = plain.slice(0, i);
+      if (!del && i === plain.length){ tEl.innerHTML = full; del = true; return setTimeout(tick, 1800); }
+      if (del && i === 0){ del = false; r = (r + 1) % roles.length; }
+      setTimeout(tick, del ? 35 : 70);
+    })();
+  }
+
+  /* ---------- lingua ---------- */
+  function setLang(l){
+    lang = l; root.setAttribute('data-lang', l); root.lang = l;
+    document.title = l === 'it' ? 'Nicola Milani · Digital Marketing, eCommerce B2B e Analytics' : 'Nicola Milani · Digital Marketing, B2B eCommerce & Analytics';
+    try { localStorage.setItem('nm-lang', l); } catch(e) {}
+    applyLinks(); startTyping();
+  }
+  document.querySelectorAll('.lang [data-set]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-set')); }); });
+
+  /* ---------- reveal, contatori ---------- */
+  function count(b){
+    var target = +b.dataset.count, suf = b.dataset.suffix || '', t0 = null;
+    if (reduce){ b.textContent = target + suf; return; }
+    function step(t){ if (!t0) t0 = t; var p = Math.min((t - t0) / 1400, 1); b.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    if (!reduce) document.querySelectorAll('[data-count]').forEach(function(b){ b.textContent = '0' + (b.dataset.suffix || ''); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var t = e.target; t.classList.add('in');
+        t.querySelectorAll('[data-count]').forEach(count);
+        io.unobserve(t);
+      });
+    }, {threshold:.15});
+    revealEls.forEach(function(n, k){ n.style.transitionDelay = (k % 4) * 80 + 'ms'; io.observe(n); });
+  } else {
+    revealEls.forEach(function(n){ n.classList.add('in'); });
+  }
+
+  /* ---------- card: bagliore e inclinazione ---------- */
+  if (!reduce) document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('mousemove', function(ev){
+      var r = c.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
+      c.style.setProperty('--mx', x + 'px'); c.style.setProperty('--my', y + 'px');
+      c.style.transform = 'perspective(800px) rotateX(' + ((y / r.height - .5) * -5) + 'deg) rotateY(' + ((x / r.width - .5) * 5) + 'deg)';
+    });
+    c.addEventListener('mouseleave', function(){ c.style.transform = ''; });
+  });
+
+  /* ---------- marquee: cloni sufficienti a coprire lo schermo ---------- */
+  function buildMarquee(){
+    document.querySelectorAll('.track').forEach(function(tr){
+      var sets = tr.querySelectorAll('.set');
+      for (var q = 1; q < sets.length; q++) tr.removeChild(sets[q]);
+      if (reduce) return;
+      var set = sets[0], w = set.offsetWidth || 1, n = Math.max(2, Math.ceil(window.innerWidth * 2 / w));
+      if (n % 2) n++;
+      for (var k = 1; k < n; k++){ var c = set.cloneNode(true); c.setAttribute('aria-hidden', 'true'); tr.appendChild(c); }
+    });
+  }
+
+  /* ---------- hero: curve di livello animate (marching squares) ---------- */
+  var cv = document.getElementById('net'), ctx = cv.getContext('2d');
+  var W, H, CELL = 14, cols, rows, F, LEVELS = 14, t = 0, last = 0, raf = 0;
+  var heroVisible = true, pageVisible = !document.hidden;
+  var mouse = {x:-9999, y:-9999, s:0};
+  var perm = new Uint8Array(512), P = [], k;
+  for (k = 0; k < 256; k++) P[k] = k;
+  for (k = 255; k > 0; k--){ var j = Math.floor(Math.random() * (k + 1)), tmp = P[k]; P[k] = P[j]; P[j] = tmp; }
+  for (k = 0; k < 512; k++) perm[k] = P[k & 255];
+  function fade(x){ return x * x * x * (x * (x * 6 - 15) + 10); }
+  function lerp(a, b, x){ return a + (b - a) * x; }
+  function hsh(i, j, kk){ return perm[perm[perm[i & 255] + (j & 255)] + (kk & 255)] / 255; }
+  function noise(x, y, z){
+    var X = Math.floor(x), Y = Math.floor(y), Z = Math.floor(z); x -= X; y -= Y; z -= Z;
+    var u = fade(x), v = fade(y), w = fade(z);
+    return lerp(
+      lerp(lerp(hsh(X, Y, Z), hsh(X + 1, Y, Z), u), lerp(hsh(X, Y + 1, Z), hsh(X + 1, Y + 1, Z), u), v),
+      lerp(lerp(hsh(X, Y, Z + 1), hsh(X + 1, Y, Z + 1), u), lerp(hsh(X, Y + 1, Z + 1), hsh(X + 1, Y + 1, Z + 1), u), v), w);
+  }
+  function seg(ax, ay, bx, by){ ctx.moveTo(ax, ay); ctx.lineTo(bx, by); }
+  function size(){
+    var d = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.offsetWidth; H = cv.offsetHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+    CELL = W < 700 ? 20 : 14; LEVELS = W < 700 ? 10 : 14;
+    cols = Math.ceil(W / CELL) + 1; rows = Math.ceil(H / CELL) + 1; F = new Float32Array(cols * rows);
+    if (reduce) render();
+  }
+  function render(){
+    var sc = 0.0042, R2 = 160 * 160, x, y, l;
+    mouse.s += ((mouse.x > -999 ? 1 : 0) - mouse.s) * 0.06;
+    for (y = 0; y < rows; y++) for (x = 0; x < cols; x++){
+      var px = x * CELL, py = y * CELL;
+      var v = noise(px * sc, py * sc, t) * 0.7 + noise(px * sc * 2.1, py * sc * 2.1, t * 1.6) * 0.3;
+      var dx = px - mouse.x, dy = py - mouse.y;
+      v += 0.22 * mouse.s * Math.exp(-(dx * dx + dy * dy) / R2);
+      F[y * cols + x] = v;
+    }
+    ctx.clearRect(0, 0, W, H);
+    for (l = 1; l < LEVELS; l++){
+      var th = 0.18 + l * (0.72 / LEVELS), major = (l % 4 === 0);
+      ctx.strokeStyle = major ? 'rgba(127,162,255,.55)' : 'rgba(127,162,255,.22)';
+      ctx.lineWidth = major ? 1.3 : 0.8;
+      ctx.beginPath();
+      for (y = 0; y < rows - 1; y++) for (x = 0; x < cols - 1; x++){
+        var a = F[y * cols + x], b = F[y * cols + x + 1], c = F[(y + 1) * cols + x + 1], d = F[(y + 1) * cols + x];
+        var idx = (a > th ? 8 : 0) | (b > th ? 4 : 0) | (c > th ? 2 : 0) | (d > th ? 1 : 0);
+        if (idx === 0 || idx === 15) continue;
+        var x0 = x * CELL, y0 = y * CELL, x1 = x0 + CELL, y1 = y0 + CELL;
+        var tx = x0 + CELL * (th - a) / (b - a), ry = y0 + CELL * (th - b) / (c - b),
+            bx = x0 + CELL * (th - d) / (c - d), ly = y0 + CELL * (th - a) / (d - a);
+        switch (idx){
+          case 1: case 14: seg(x0, ly, bx, y1); break;
+          case 2: case 13: seg(bx, y1, x1, ry); break;
+          case 3: case 12: seg(x0, ly, x1, ry); break;
+          case 4: case 11: seg(tx, y0, x1, ry); break;
+          case 5: seg(x0, ly, tx, y0); seg(bx, y1, x1, ry); break;
+          case 6: case 9: seg(tx, y0, bx, y1); break;
+          case 7: case 8: seg(x0, ly, tx, y0); break;
+          case 10: seg(tx, y0, x1, ry); seg(x0, ly, bx, y1); break;
+        }
+      }
+      ctx.stroke();
+    }
+  }
+  function frame(now){ raf = requestAnimationFrame(frame); if (now - last < 33) return; last = now; t += 0.0035; render(); }
+  function update(){
+    var go = heroVisible && pageVisible && !reduce;
+    if (go && !raf){ raf = requestAnimationFrame(frame); }
+    else if (!go && raf){ cancelAnimationFrame(raf); raf = 0; }
+  }
+  cv.parentElement.addEventListener('mousemove', function(e){ var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+  cv.parentElement.addEventListener('mouseleave', function(){ mouse.x = mouse.y = -9999; });
+  document.addEventListener('visibilitychange', function(){ pageVisible = !document.hidden; update(); });
+  if ('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){ heroVisible = en[0].isIntersecting; update(); }, {threshold:0}).observe(cv.parentElement);
+  }
+  var rz;
+  window.addEventListener('resize', function(){ size(); clearTimeout(rz); rz = setTimeout(buildMarquee, 200); });
+
+  /* ---------- avvio ---------- */
+  applyLinks(); startTyping(); size(); buildMarquee(); update();
+})();
+</script>
+<script>
+(function(){
+  var lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
+  var im=document.createElement('img');lb.appendChild(im);document.body.appendChild(lb);
+  function close(){lb.classList.remove('open');im.removeAttribute('src');}
+  document.querySelectorAll('.shot-btn').forEach(function(b){b.addEventListener('click',function(){im.src=b.getAttribute('data-full');im.alt=b.getAttribute('aria-label');lb.classList.add('open');});});
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body>
+</html>
