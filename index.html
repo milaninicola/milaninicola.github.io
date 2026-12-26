@@ -282,7 +282,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
       <a class="btn primary" data-link="linkedin" data-cta="hero-linkedin">LinkedIn</a>
     </div>
     <div class="chips reveal">
-      <a class="chip" href="#work"><b data-count="48" data-suffix="">48</b><span><span class="l-en">brands, campaigns on B2B platforms</span><span class="l-it">brand, campagne su piattaforme B2B</span></span></a>
+      <a class="chip" href="#work"><b data-count="48" data-suffix="+">48+</b><span><span class="l-en">brands, campaigns on B2B platforms</span><span class="l-it">brand, campagne su piattaforme B2B</span></span></a>
       <a class="chip" href="#work"><b data-count="5" data-suffix="">5</b><span><span class="l-en">B2B platforms I run content on</span><span class="l-it">piattaforme B2B di cui curo i contenuti</span></span></a>
       <a class="chip" href="#work"><b data-count="130" data-suffix="K+">130K+</b><span><span class="l-en">platform users in 48 countries</span><span class="l-it">utenti delle piattaforme in 48 paesi</span></span></a>
     </div>
@@ -447,7 +447,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
 window.NM_CONFIG = {
   linkedin: 'https://www.linkedin.com/in/milaninicola',
   email: 'mnicola2525@gmail.com',
-  cv: '',   /* metti 'cv.pdf' solo quando il CV pubblico e' nel repo */
+  cv: 'cv/Nicola_Milani_CV.pdf',   /* versione pubblica senza telefono; il menu offre anche Word e versione con foto */
   goatcounter: ''   /* opzionale: il codice del tuo sito GoatCounter (conta i click sulle CTA). Vuoto = nessuno script esterno. */
 };
 </script>
@@ -701,10 +701,24 @@ window.NM_CONFIG = {
   var menu=null;
   function close(){ if(menu){ menu.remove(); menu=null; } }
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[data-link="email"]');
+    var a=e.target.closest&&e.target.closest('a[data-link="email"],a[data-link="cv"]');
     if(!a){ if(menu&&!menu.contains(e.target)) close(); return; }
     e.preventDefault(); close();
     var it=document.documentElement.getAttribute('data-lang')==='it', to=window.NM_CONFIG.email;
+    function place(){
+      document.body.appendChild(menu);
+      var r=a.getBoundingClientRect();
+      var k=a.currentCSSZoom||1;
+      menu.style.top=((r.bottom+window.pageYOffset)/k+8)+'px';
+      menu.style.left=Math.max(12,Math.min((r.left+window.pageXOffset)/k,document.documentElement.clientWidth/k-menu.offsetWidth-12))+'px';
+    }
+    if(a.getAttribute('data-link')==='cv'){
+      menu=document.createElement('div'); menu.className='mail-menu';
+      [['PDF','.pdf'],[it?'PDF con foto':'PDF with photo','_Photo.pdf'],['Word','.docx'],[it?'Word con foto':'Word with photo','_Photo.docx']].forEach(function(f){
+        var l=document.createElement('a'); l.textContent=f[0]; l.href='cv/Nicola_Milani_CV'+f[1]; l.setAttribute('download',''); menu.appendChild(l);
+      });
+      place(); return;
+    }
     var href=a.getAttribute('href'), q=new URLSearchParams(href.split('?')[1]||'');
     var su=encodeURIComponent(q.get('subject')||''), body=encodeURIComponent(q.get('body')||'');
     menu=document.createElement('div'); menu.className='mail-menu';
@@ -717,11 +731,7 @@ window.NM_CONFIG = {
       ev.stopPropagation();
       if(navigator.clipboard){ navigator.clipboard.writeText(to).then(function(){ b.textContent=it?'Copiato':'Copied'; },function(){ b.textContent=to; }); } else { b.textContent=to; }
     });
-    menu.appendChild(b); document.body.appendChild(menu);
-    var r=a.getBoundingClientRect();
-    var k=a.currentCSSZoom||1;
-    menu.style.top=((r.bottom+window.pageYOffset)/k+8)+'px';
-    menu.style.left=Math.max(12,Math.min((r.left+window.pageXOffset)/k,document.documentElement.clientWidth/k-menu.offsetWidth-12))+'px';
+    menu.appendChild(b); place();
   });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
