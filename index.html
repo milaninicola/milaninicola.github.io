@@ -145,6 +145,12 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
   .card-img{object-position:top}
   .nav-actions .btn{white-space:nowrap}
   @media(max-width:560px){.nav-actions [data-cta=nav-contact]{display:none}}
+  .ico{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:rgba(61,107,255,.12);border:1px solid var(--line);color:var(--a2);margin-bottom:14px}
+  .subh{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:48px 0 18px}
+  .subp{color:var(--muted);max-width:640px;margin:-6px 0 8px}
+  .card-img.app{height:auto;aspect-ratio:16/9;object-position:center}
+  .strip .lg{margin-right:0}
+  #projects .gallery{margin-top:24px}
   .tools-h{margin:34px 0 14px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
   .tools{display:flex;flex-wrap:wrap;gap:12px}
   .tool{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);font-size:15px}
@@ -224,8 +230,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
     <ul id="menu">
       <li><a href="#path"><span class="l-en">Experience</span><span class="l-it">Esperienza</span></a></li>
       <li><a href="#work"><span class="l-en">Day to day</span><span class="l-it">Lavoro</span></a></li>
-      <li><a href="#design">Design</a></li>
-      <li><a href="#projects"><span class="l-en">Builds</span><span class="l-it">Progetti</span></a></li>
+      <li><a href="#projects"><span class="l-en">Work</span><span class="l-it">Lavori</span></a></li>
       <li><a href="#toolkit"><span class="l-en">Tools</span><span class="l-it">Strumenti</span></a></li>
     </ul>
     <div class="nav-actions">
@@ -266,11 +271,11 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
   <div class="wrap">
     <span class="strip-label"><span class="l-en">Experience and education</span><span class="l-it">Esperienze e studi</span></span>
     <ul>
-      <li>EssilorLuxottica</li>
-      <li>Reckitt</li>
-      <li>TEDxUNICATT</li>
-      <li>Università Cattolica del Sacro Cuore</li>
-      <li>IUSVE</li>
+      <li><span class="lg"><img src="img/logo-essilorluxottica.svg" alt="EssilorLuxottica" loading="lazy"></span></li>
+      <li><span class="lg"><img src="img/logo-reckitt.svg" alt="Reckitt" loading="lazy"></span></li>
+      <li><span class="lg dk"><img src="img/logo-tedxunicatt.png" alt="TEDxUNICATT" loading="lazy"></span></li>
+      <li><span class="lg zm"><img src="img/logo-unicatt.svg" alt="Università Cattolica del Sacro Cuore" loading="lazy"></span></li>
+      <li><span class="lg"><img src="img/logo-iusve.svg" alt="IUSVE" loading="lazy"></span></li>
     </ul>
   </div>
 </div>
@@ -296,31 +301,31 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
       <!-- POLICY: verifica con manager/HR quali numeri e quali campagne puoi pubblicare. Nel dubbio usa dati aggregati o anonimizzati. -->
       <div class="grid">
         <div class="card wide reveal">
-          <span class="tag t-work"><span class="l-en">Platforms</span><span class="l-it">Piattaforme</span></span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><span class="tag t-work"><span class="l-en">Platforms</span><span class="l-it">Piattaforme</span></span>
           <h3><span class="l-en">B2B platform management</span><span class="l-it">Gestione delle piattaforme B2B</span></h3>
           <p><span class="l-en">Day-to-day management of the B2B e-commerce platforms and campaign coordination across 48+ countries, with performance reporting in Adobe Analytics.</span><span class="l-it">Gestione quotidiana delle piattaforme e-commerce B2B e coordinamento delle campagne in oltre 48 paesi, con reporting delle performance su Adobe Analytics.</span></p>
           <p class="metric"><span class="l-en">130K+ B2B users</span><span class="l-it">130K+ utenti B2B</span></p>
         </div>
         <div class="card reveal">
-          <span class="tag t-work"><span class="l-en">Launch</span><span class="l-it">Lancio</span></span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.3-2 4-2 4s2.7-.5 4-2"/><path d="M12 15 9 12c1-3 3-6 6-8 2-1 4-1 5-1 0 1 0 3-1 5-2 3-5 5-8 6Z"/><circle cx="15.5" cy="8.5" r="1.3"/></svg></span><span class="tag t-work"><span class="l-en">Launch</span><span class="l-it">Lancio</span></span>
           <h3><span class="l-en">Smart glasses go-to-market</span><span class="l-it">Go-to-market degli smart glasses</span></h3>
           <p><span class="l-en">Teaser and launch campaigns for opticians across Europe, tracked from banner to request.</span><span class="l-it">Campagne teaser e di lancio per gli ottici in tutta Europa, tracciate dal banner alla richiesta.</span></p>
           <!-- METRICA: aggiungi un numero con baseline e periodo, es. <p class="metric">+X% richieste vs lancio precedente</p> -->
         </div>
         <div class="card reveal">
-          <span class="tag t-work">Analytics</span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="tag t-work">Analytics</span>
           <h3><span class="l-en">ROI model</span><span class="l-it">Modello di ROI</span></h3>
           <p><span class="l-en">Links each initiative to its cost and results, so the team knows what to repeat and what to drop.</span><span class="l-it">Collega ogni iniziativa al suo costo e ai suoi risultati, così il team sa cosa ripetere e cosa abbandonare.</span></p>
           <!-- METRICA: es. numero di iniziative valutate con il modello -->
         </div>
         <div class="card reveal">
-          <span class="tag t-work">Testing</span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a6 6 0 0 0 6 6h6"/><path d="m15 12 3 3-3 3"/><circle cx="6" cy="3" r="0"/><path d="M6 21v-6"/></svg></span><span class="tag t-work">Testing</span>
           <h3><span class="l-en">Landing pages and A/B tests</span><span class="l-it">Landing page e test A/B</span></h3>
           <p><span class="l-en">Analytics reviews and test design to choose layouts on data, not on opinion.</span><span class="l-it">Analisi dei dati e disegno dei test per scegliere i layout sui dati, non sulle opinioni.</span></p>
           <!-- METRICA: es. variazione di conversione del test migliore, con periodo -->
         </div>
         <div class="card reveal">
-          <span class="tag t-work">AI</span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 16 .7 1.8L21.5 18.5l-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7L19 16Z"/></svg></span><span class="tag t-work">AI</span>
           <h3><span class="l-en">AI-assisted editorial planning</span><span class="l-it">Pianificazione editoriale con l'AI</span></h3>
           <p><span class="l-en">A planning model built with AI tools that turns a season of campaigns into one shared calendar.</span><span class="l-it">Un modello di pianificazione costruito con strumenti AI che trasforma una stagione di campagne in un unico calendario condiviso.</span></p>
           <!-- METRICA: es. ore risparmiate a settimana, con come le hai misurate -->
@@ -328,69 +333,57 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
       </div>
     </div>
   </section>
-  <section id="design">
+  <section id="projects">
     <div class="wrap">
-      <div class="eyebrow reveal"><span class="l-en">Design</span><span class="l-it">Design</span></div>
-      <h2 class="reveal"><span class="l-en">Brand, events and interfaces I designed.</span><span class="l-it">Brand, eventi e interfacce che ho disegnato.</span></h2>
+      <div class="eyebrow reveal"><span class="l-en">Selected work</span><span class="l-it">Lavori selezionati</span></div>
+      <h2 class="reveal"><span class="l-en">Things I build and design.</span><span class="l-it">Cose che costruisco e disegno.</span></h2>
+      <h3 class="subh reveal"><span class="l-en">Built</span><span class="l-it">Costruito</span></h3>
+      <div class="grid">
+        <div class="card reveal ">
+          <img class="card-img app" src="img/app-training.jpg" alt="Illustrative screen of the training app, with demo data" loading="lazy">
+          <span class="tag t-side"><span class="l-en">Web app</span><span class="l-it">Web app</span></span>
+          <h3><span class="l-en">Training app</span><span class="l-it">App di allenamento</span></h3>
+          <p><span class="l-en">A personal workout app with planned sets, an algorithm that says when to add, hold or drop weight, a built-in timer and automatic progress logs. Built with AI coding tools when my timer app went paid.</span><span class="l-it">Un'app personale per l'allenamento con serie pianificate, un algoritmo che indica quando aumentare, mantenere o ridurre il carico, un timer integrato e log dei progressi automatici. Costruita con strumenti AI quando la mia app timer è diventata a pagamento.</span></p>
+        </div>
+        <div class="card reveal ">
+          <img class="card-img app" src="img/app-investment.jpg" alt="Illustrative screen of the investment app, with demo data" loading="lazy">
+          <span class="tag t-side"><span class="l-en">Web app</span><span class="l-it">Web app</span></span>
+          <h3><span class="l-en">Investment app</span><span class="l-it">App per gli investimenti</span></h3>
+          <p><span class="l-en">A personal app to follow my ETF portfolio in one place: value over time and allocation.</span><span class="l-it">Un'app personale per seguire il mio portafoglio di ETF in un unico posto: valore nel tempo e allocazione.</span></p>
+        </div>
+        <div class="card reveal ">
+          <img class="card-img app" src="img/app-automations.jpg" alt="Diagram of the automation workflow: sources, GitHub Actions, Claude, Notion and Sheets" loading="lazy">
+          <span class="tag t-side"><span class="l-en">Automation</span><span class="l-it">Automazione</span></span>
+          <h3><span class="l-en">Everyday automations</span><span class="l-it">Automazioni quotidiane</span></h3>
+          <p><span class="l-en">Small pipelines with APIs and GitHub Actions that collect, sort and summarise information so I don't have to.</span><span class="l-it">Piccole pipeline con API e GitHub Actions che raccolgono, ordinano e riassumono informazioni al posto mio.</span></p>
+        </div>
+        <div class="card reveal ">
+          <img class="card-img app" src="img/app-polar-concept.jpg" alt="Concept screen of the Polar H10 heart monitor app" loading="lazy">
+          <span class="tag t-side"><span class="l-en">Concept</span><span class="l-it">Concept</span></span>
+          <h3><span class="l-en">Polar H10 heart monitor app</span><span class="l-it">App per il cardiofrequenzimetro Polar H10</span></h3>
+          <p><span class="l-en">A design concept for an iPhone app that turns a Polar H10 chest strap into an all-day heart data logger, with a daily summary. Not built yet. A personal tool, not a medical device.</span><span class="l-it">Concept di un'app per iPhone che trasforma la fascia Polar H10 in un registratore di dati cardiaci per tutta la giornata, con un riepilogo quotidiano. Non ancora realizzata. Strumento personale, non un dispositivo medico.</span></p>
+        </div>
+        <div class="card wide reveal">
+          <span class="tag t-brand"><span class="l-en">Brand</span><span class="l-it">Brand</span></span>
+          <h3>SATA</h3>
+          <p><span class="l-en">My own t-shirt label: black tees in organic and recycled cotton, with a fossil-inspired mark in the spirit of outdoor brands.</span><span class="l-it">Il mio marchio di t-shirt: magliette nere in cotone biologico e riciclato, con un segno ispirato ai fossili nello spirito dei brand outdoor.</span></p>
+        </div>
+      </div>
+      <h3 class="subh reveal"><span class="l-en">Designed</span><span class="l-it">Disegnato</span></h3>
+      <p class="subp reveal"><span class="l-en">Marketing lead for four TEDxUNICATT editions: identity, print and social. The top talk passed 441K YouTube views.</span><span class="l-it">Responsabile marketing per quattro edizioni di TEDxUNICATT: identità, stampa e social. Il talk più visto ha superato le 441K visualizzazioni su YouTube.</span></p>
       <div class="gallery">
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/urban-tales.jpg" aria-label="Urban Tales"><img src="img/urban-tales.jpg" alt="Urban Tales, TEDxUNICATT 2025" loading="lazy"></button>
-          <figcaption><b>Urban Tales</b> <span class="sub">TEDxUNICATT 2025</span><span class="l-en">Visual identity and social kit for the event on how cities shape our lives.</span><span class="l-it">Identità visiva e kit social per l'evento su come le città cambiano le nostre vite.</span></figcaption></figure>
         <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/beyond.jpg" aria-label="Beyond"><img src="img/beyond.jpg" alt="Beyond, TEDxUNICATT 2024" loading="lazy"></button>
           <figcaption><b>Beyond</b> <span class="sub">TEDxUNICATT 2024</span><span class="l-en">Identity, printed programme and speaker cards for the edition on looking past limits.</span><span class="l-it">Identità, programma stampato e card dei relatori per l'edizione sul guardare oltre i limiti.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/urban-tales.jpg" aria-label="Urban Tales"><img src="img/urban-tales.jpg" alt="Urban Tales, TEDxUNICATT 2025" loading="lazy"></button>
+          <figcaption><b>Urban Tales</b> <span class="sub">TEDxUNICATT 2025</span><span class="l-en">Visual identity and social kit for the event on how cities shape our lives.</span><span class="l-it">Identità visiva e kit social per l'evento su come le città cambiano le nostre vite.</span></figcaption></figure>
         <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/slow-motion.jpg" aria-label="Slow Motion"><img src="img/slow-motion.jpg" alt="Slow Motion, TEDxUNICATT 2024" loading="lazy"></button>
           <figcaption><b>Slow Motion</b> <span class="sub">TEDxUNICATT 2024</span><span class="l-en">Logo system and event branding on living at a more balanced pace.</span><span class="l-it">Sistema di logo e immagine coordinata dell'evento sul vivere a un ritmo più equilibrato.</span></figcaption></figure>
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/urban-careers.jpg" aria-label="Urban Careers"><img src="img/urban-careers.jpg" alt="Urban Careers, TEDxUNICATT" loading="lazy"></button>
-          <figcaption><b>Urban Careers</b> <span class="sub">TEDxUNICATT</span><span class="l-en">Poster, speaker cards and programme for a career-focused panel in Milan.</span><span class="l-it">Locandina, card dei relatori e programma per un panel sul lavoro a Milano.</span></figcaption></figure>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/namastenow.jpg" aria-label="NamasteNow"><img src="img/namastenow.jpg" alt="NamasteNow, App concept" loading="lazy"></button>
+          <figcaption><b>NamasteNow</b> <span class="sub">App concept</span><span class="l-en">UX/UI design of a yoga lessons app: onboarding, course catalogue, booking and payment.</span><span class="l-it">Progetto UX/UI di un'app per lezioni di yoga: onboarding, catalogo corsi, prenotazione e pagamento.</span></figcaption></figure>
         <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/cremona.jpg" aria-label="Cremona in Pensione"><img src="img/cremona.jpg" alt="Cremona in Pensione, Concept" loading="lazy"></button>
           <figcaption><b>Cremona in Pensione</b> <span class="sub">Concept</span><span class="l-en">A cultural event concept to bring young people back to the city, with context analysis and programme.</span><span class="l-it">Concept di evento culturale per riportare i giovani in città, con analisi di contesto e programma.</span></figcaption></figure>
         <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/glam-rock.jpg" aria-label="Glam Rock"><img src="img/glam-rock.jpg" alt="Glam Rock, Campaign concept" loading="lazy"></button>
           <figcaption><b>Glam Rock</b> <span class="sub">Campaign concept</span><span class="l-en">A communication concept for a music event, from posters to Instagram.</span><span class="l-it">Un concept di comunicazione per un evento musicale, dai poster a Instagram.</span></figcaption></figure>
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/namastenow.jpg" aria-label="NamasteNow"><img src="img/namastenow.jpg" alt="NamasteNow, App concept" loading="lazy"></button>
-          <figcaption><b>NamasteNow</b> <span class="sub">App concept</span><span class="l-en">UX/UI design of a yoga lessons app: onboarding, course catalogue, booking and payment.</span><span class="l-it">Progetto UX/UI di un'app per lezioni di yoga: onboarding, catalogo corsi, prenotazione e pagamento.</span></figcaption></figure>
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/dispensa-emilia.jpg" aria-label="Dispensa Emilia"><img src="img/dispensa-emilia.jpg" alt="Dispensa Emilia, Process book" loading="lazy"></button>
-          <figcaption><b>Dispensa Emilia</b> <span class="sub">Process book</span><span class="l-en">Analysis of a food chain and a strategy to grow customer service and app use.</span><span class="l-it">Analisi di una catena food e strategia per migliorare servizio clienti e uso dell'app.</span></figcaption></figure>
-      </div>
-    </div>
-  </section>
-  <section id="projects">
-    <div class="wrap">
-      <div class="eyebrow reveal"><span class="l-en">After hours</span><span class="l-it">Fuori orario</span></div>
-      <h2 class="reveal"><span class="l-en">Things I build because I need them.</span><span class="l-it">Cose che costruisco perché mi servono.</span></h2>
-      <div class="grid">
-        <div class="card reveal">
-          <span class="icon" aria-hidden="true">🏋️</span><span class="tag t-side">Web app</span>
-          <h3><span class="l-en">Training app</span><span class="l-it">App di allenamento</span></h3>
-          <p><span class="l-en">A personal workout app with planned sets, an algorithm that says when to add, hold or drop weight, a built-in timer and automatic progress logs. Built with AI coding tools when my timer app went paid.</span><span class="l-it">Un'app personale per l'allenamento con serie pianificate, un algoritmo che indica quando aumentare, mantenere o ridurre il carico, un timer integrato e log dei progressi automatici. Costruita con strumenti AI di coding quando la mia app timer è passata a pagamento.</span></p>
-          <!-- DEMO: se l'app è pubblica, scommenta e metti l'URL (una demo dal vivo è la tua prova migliore per "AI Marketing"):
-          <p class="metric"><a href="https://URL-DELLA-DEMO" target="_blank" rel="noopener" data-cta="demo-training"><span class="l-en">Try it live →</span><span class="l-it">Provala dal vivo →</span></a></p> -->
-        </div>
-        <div class="card reveal">
-          <span class="icon" aria-hidden="true">🦖</span><span class="tag t-brand">Brand</span>
-          <h3>SATA</h3>
-          <p><span class="l-en">My own t-shirt label: black tees in organic and recycled cotton, with a fossil-inspired mark in the spirit of outdoor brands.</span><span class="l-it">Il mio marchio di t-shirt: magliette nere in cotone biologico e riciclato, con un segno ispirato ai fossili nello spirito dei brand outdoor.</span></p>
-        </div>
-        <div class="card reveal">
-          <img class="card-img" src="img/beyond.jpg" alt="Beyond, TEDxUNICATT 2024 identity" loading="lazy">
-          <span class="icon" aria-hidden="true">🎤</span><span class="tag t-brand"><span class="l-en">Events</span><span class="l-it">Eventi</span></span>
-          <h3>TEDxUNICATT</h3>
-          <p><span class="l-en">Marketing lead for four editions. The top talk passed 441K YouTube views.</span><span class="l-it">Responsabile marketing per quattro edizioni. Il talk più visto ha superato le 441K visualizzazioni su YouTube.</span></p>
-          <p class="metric"><span class="l-en">441K+ views on the top talk</span><span class="l-it">441K+ visualizzazioni sul talk più visto</span></p>
-        </div>
-        <div class="card reveal">
-          <span class="icon" aria-hidden="true">📈</span><span class="tag t-side"><span class="l-en">Web app</span><span class="l-it">Web app</span></span>
-          <h3><span class="l-en">Investment app</span><span class="l-it">App per gli investimenti</span></h3>
-          <p><span class="l-en">A personal app to follow my ETF portfolio in one place.</span><span class="l-it">Un'app personale per seguire il mio portafoglio di ETF in un unico posto.</span></p>
-        </div>
-        <div class="card reveal">
-          <span class="icon" aria-hidden="true">❤️</span><span class="tag t-side"><span class="l-en">Idea</span><span class="l-it">Idea</span></span>
-          <h3><span class="l-en">Polar H10 heart monitor app</span><span class="l-it">App per il cardiofrequenzimetro Polar H10</span></h3>
-          <p><span class="l-en">An iPhone app idea that turns a Polar H10 chest strap into an all-day heart data logger, with a daily summary. A personal tool, not a medical device.</span><span class="l-it">Idea di app per iPhone che trasforma la fascia Polar H10 in un registratore di dati cardiaci per tutta la giornata, con un riepilogo quotidiano. Strumento personale, non un dispositivo medico.</span></p>
-        </div>
-        <div class="card reveal">
-          <span class="icon" aria-hidden="true">⚙️</span><span class="tag t-side"><span class="l-en">Automation</span><span class="l-it">Automazione</span></span>
-          <h3><span class="l-en">Everyday automations</span><span class="l-it">Automazioni quotidiane</span></h3>
-          <p><span class="l-en">Small pipelines with APIs and GitHub Actions that collect, sort and summarise information so I don't have to.</span><span class="l-it">Piccole pipeline con API e GitHub Actions che raccolgono, ordinano e riassumono informazioni al posto mio.</span></p>
-        </div>
       </div>
     </div>
   </section>
@@ -660,6 +653,27 @@ window.NM_CONFIG = {
   document.querySelectorAll('.shot-btn').forEach(function(b){b.addEventListener('click',function(){im.src=b.getAttribute('data-full');im.alt=b.getAttribute('aria-label');lb.classList.add('open');});});
   lb.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+<script>
+(function(){
+  var nav=76;
+  function go(id){
+    var t=document.getElementById(id); if(!t) return;
+    var tries=0;
+    function pos(){return t.getBoundingClientRect().top+window.pageYOffset-nav;}
+    window.scrollTo({top:pos(),behavior:'smooth'});
+    var iv=setInterval(function(){
+      tries++;
+      if(Math.abs(pos()-window.pageYOffset)>4 && tries>4){window.scrollTo({top:pos(),behavior:'auto'});}
+      if(tries>12){clearInterval(iv);}
+    },150);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return;
+    var id=a.getAttribute('href').slice(1); if(!id||!document.getElementById(id)) return;
+    e.preventDefault(); go(id); try{history.replaceState(null,'','#'+id);}catch(_){}
+  });
 })();
 </script>
 </body>
