@@ -267,7 +267,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
     </ul>
     <div class="nav-actions">
       <div class="lang" role="group" aria-label="Language / Lingua"><button type="button" data-set="en" lang="en">EN</button><button type="button" data-set="it" lang="it">IT</button></div>
-      <a class="btn primary small" href="#contact" data-cta="nav-contact"><span class="l-en">Contact me</span><span class="l-it">Contattami</span></a>
+      <a class="btn primary small" data-link="email" data-cta="nav-contact"><span class="l-en">Contact me</span><span class="l-it">Contattami</span></a>
       <a class="btn small" data-link="cv" data-cta="nav-cv" download><span class="l-en">CV</span><span class="l-it">CV</span></a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
     </div>
@@ -286,7 +286,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
       <span class="l-it">Digital Marketing, E-commerce e Analytics.<br>Lavoro dove si incontrano e-commerce B2B, analytics e strumenti costruiti con l'AI.</span>
     </p>
     <div class="links">
-      <a class="btn primary" href="#contact" data-cta="hero-contact"><span class="l-en">Contact me</span><span class="l-it">Contattami</span></a>
+      <a class="btn primary" data-link="email" data-cta="hero-contact"><span class="l-en">Contact me</span><span class="l-it">Contattami</span></a>
       <a class="btn" data-link="cv" data-cta="hero-cv" download><span class="l-en">Download CV</span><span class="l-it">Scarica il CV</span></a>
       <a class="btn primary" data-link="linkedin" data-cta="hero-linkedin">LinkedIn</a>
     </div>
@@ -438,7 +438,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
           <li><span class="l-en">Based in Milan, working in an international team</span><span class="l-it">A Milano, in un team internazionale</span></li>
         </ul>
         <div class="links">
-          <a class="btn primary" data-link="email" data-cta="contact-email"><span class="l-en">Email me</span><span class="l-it">Scrivimi</span></a>
+          <a class="btn primary" data-link="email" data-cta="contact-email"><span class="l-en">Contact me</span><span class="l-it">Contattami</span></a>
           <a class="btn primary" data-link="linkedin" data-cta="contact-linkedin">LinkedIn</a>
           <a class="btn" data-link="cv" data-cta="contact-cv" download><span class="l-en">Download CV</span><span class="l-it">Scarica il CV</span></a>
         </div>
@@ -723,8 +723,9 @@ window.NM_CONFIG = {
     }
     if(a.getAttribute('data-link')==='cv'){
       menu=document.createElement('div'); menu.className='mail-menu';
-      [['PDF','.pdf'],[it?'PDF con foto':'PDF with photo','_Photo.pdf'],['Word','.docx'],[it?'Word con foto':'Word with photo','_Photo.docx']].forEach(function(f){
-        var l=document.createElement('a'); l.textContent=f[0]; l.href='cv/Nicola_Milani_CV'+f[1]; l.setAttribute('download',''); menu.appendChild(l);
+      var base='cv/Nicola_Milani_CV'+(it?'_IT':'');
+      [[it?'PDF senza foto':'PDF without photo','.pdf'],[it?'PDF con foto':'PDF with photo','_Photo.pdf'],[it?'Word senza foto':'Word without photo','.docx'],[it?'Word con foto':'Word with photo','_Photo.docx']].forEach(function(f){
+        var l=document.createElement('a'); l.textContent=f[0]; l.href=base+f[1]; l.setAttribute('download',''); menu.appendChild(l);
       });
       place(); return;
     }
