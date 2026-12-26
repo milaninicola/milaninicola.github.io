@@ -227,14 +227,12 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
   #projects .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
   #projects .shot{margin:0;display:flex;flex-direction:column}
   #projects .shot img{aspect-ratio:4/3;object-fit:cover;object-position:top}
-  #projects .shot img[src$="sata-logo.jpg"]{object-fit:contain;object-position:center;background:#000}
+  #projects .shot img[src$="sata-logo-forms.jpg"]{object-fit:contain;object-position:center;background:#000}
   /* scelta email */
   .mail-menu{position:absolute;z-index:100;display:flex;flex-direction:column;min-width:220px;padding:8px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
   .mail-menu a,.mail-menu button{display:block;text-align:left;padding:10px 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
   .mail-menu a:hover,.mail-menu button:hover{background:rgba(61,107,255,.18)}
 
-  /* scala desktop */
-  @media(min-width:900px){html{zoom:.9}.hero{min-height:calc(100vh / .9)}}
   @media (prefers-reduced-motion: reduce){
     *{animation:none!important;transition:none!important}
     .js .reveal{opacity:1;transform:none}
@@ -414,10 +412,8 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
           <figcaption><b>Cremona in Pensione</b> <span class="sub">Concept</span><span class="l-en">A cultural event concept to bring young people back to the city, with context analysis and programme.</span><span class="l-it">Concept di evento culturale per riportare i giovani in città, con analisi di contesto e programma.</span></figcaption></figure>
         <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/glam-rock.jpg" aria-label="Glam Rock"><img src="img/glam-rock.jpg" alt="Glam Rock, Campaign concept" loading="lazy"></button>
           <figcaption><b>Glam Rock</b> <span class="sub">Campaign concept</span><span class="l-en">A communication concept for a music event, from posters to Instagram.</span><span class="l-it">Un concept di comunicazione per un evento musicale, dai poster a Instagram.</span></figcaption></figure>
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/sata-logo.jpg" aria-label="SATA"><img src="img/sata-logo.jpg" alt="SATA fossil logo" loading="lazy"></button>
+        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/sata-logo-forms.jpg" aria-label="SATA"><img src="img/sata-logo-forms.jpg" alt="SATA fossil logo in four versions: solid, badge, topographic and outline" loading="lazy"></button>
           <figcaption><b>SATA</b> <span class="sub">Brand</span><span class="l-en">My own t-shirt label: black tees in organic and recycled cotton, with a fossil-inspired mark.</span><span class="l-it">Il mio marchio di t-shirt: magliette nere in cotone biologico e riciclato, con un segno ispirato ai fossili.</span></figcaption></figure>
-        <figure class="shot reveal"><button type="button" class="shot-btn" data-full="img/sata-prints.jpg" aria-label="SATA prints"><img src="img/sata-prints.jpg" alt="Six SATA back print slogans in white on black" loading="lazy"></button>
-          <figcaption><b>SATA prints</b> <span class="sub">Brand</span><span class="l-en">Back print series: dry one-liners about rent, degrees and life in Milan.</span><span class="l-it">Serie di stampe sul retro: battute secche su affitto, lauree e vita a Milano.</span></figcaption></figure>
       </div>
     </div>
   </section>
