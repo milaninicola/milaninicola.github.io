@@ -448,7 +448,7 @@ var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;r.classLis
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Nicola Milani</span><span><span class="l-en">Built with AI tools, hosted on GitHub Pages</span><span class="l-it">Costruito con strumenti AI, ospitato su GitHub Pages</span></span></div>
+  <div class="wrap"><span>© <span id="year">2026</span> Nicola Milani</span><span><span class="l-en">Built with AI tools, hosted on GitHub Pages</span><span class="l-it">Costruito con strumenti AI, ospitato su GitHub Pages</span></span></div>
 </footer>
 
 <script id="config">
@@ -746,5 +746,6 @@ window.NM_CONFIG = {
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body>
 </html>
